@@ -1,0 +1,747 @@
+body {
+
+    font-family: 'Nunito', sans-serif; 
+    background-color: #f0fdf2; 
+    color: #343a40;
+    line-height: 1.6;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    
+    font-family: 'Poppins', sans-serif; 
+    font-weight: 600; 
+    color: #212529;
+}
+
+
+.fw-bold { 
+    font-weight: 700 !important; 
+}
+
+.display-4, .display-5 {
+    font-weight: 800; 
+}
+/* --- WARNA LATAR BELAKANG (Dampak Positif) --- */
+.bg-light-green {
+    background-color: #e6ffe6 !important; 
+}
+.bg-light-success-05 {
+    background-color: rgba(25, 135, 84, 0.05) !important; 
+}
+.bg-light-primary-05 {
+    background-color: rgba(13, 110, 253, 0.05) !important; 
+}
+.bg-light-purple-05 {
+    background-color: rgba(111, 66, 193, 0.05) !important; 
+}
+
+/* ---  Dampak Positif Kita2 --- */
+.impact-card-v2 {
+    border: none;
+    border-radius: 1.5rem; 
+    padding: 1.5rem;
+    height: 100%;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.impact-card-v2:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.1) !important;
+}
+.impact-icon {
+    font-size: 2.5rem; 
+    margin-bottom: 0.5rem;
+}
+.impact-value {
+    font-size: 2.5rem;
+    font-weight: 700;
+    line-height: 1.2;
+}
+.impact-label {
+    font-size: 1rem;
+    color: #6c757d;
+}
+.progress {
+    height: 8px; 
+    border-radius: 4px;
+    background-color: #e9ecef;
+}
+.progress-bar {
+    border-radius: 4px;
+}
+
+/* --- PALET WARNA INTI --- */
+.text-success {
+    color: #198754 !important; 
+}
+.bg-success {
+    background-color: #198754 !important;
+}
+.text-purple {
+    color: #6f42c1 !important; 
+}
+.bg-purple {
+    background-color: #6f42c1 !important; 
+}
+.text-dark-green {
+    color: #0b5035 !important;
+}
+.bg-light-green {
+    background-color: #e6ffe6 !important;
+}
+.text-primary {
+    color: #0d6efd !important; 
+}
+.bg-primary {
+    background-color: #0d6efd !important; 
+}
+.text-warning {
+    color: #ffc107 !important; 
+}
+.bg-warning {
+    background-color: #ffc107 !important; 
+}
+
+.text-info {
+    color: #0dcaf0 !important;
+}
+.bg-info {
+    background-color: #0dcaf0 !important;
+}
+.text-brown {
+    color: #a0522d !important; 
+}
+.text-orange {
+    color: #fd7e14 !important; 
+}
+
+/* ============ NAVBAR & BUTTONS ============ */
+.navbar {
+    box-shadow: 0 4px 20px rgba(0,0,0,0.08); 
+    background-color: #fff !important;
+}
+
+.navbar-brand {
+    font-weight: 800;
+    font-size: 1.8rem;
+    color: #198754 !important;
+}
+
+.navbar-nav .nav-link {
+    font-weight: 600;
+    color: #495057;
+    margin-left: 10px;
+    padding: 10px 15px;
+    transition: all 0.3s ease;
+    border-radius: 8px; 
+}
+
+.navbar-nav .nav-link:hover,
+.navbar-nav .nav-link.active {
+    color: #198754 !important;
+    background-color: #f8f9fa;
+}
+.navbar-nav .nav-link.active {
+    border-bottom: 2px solid #198754;
+    padding-bottom: 8px;
+}
+
+.btn-success {
+    background-color: #198754;
+    border-color: #198754;
+    padding: 14px 30px; 
+    font-weight: 600;
+    border-radius: 50px;
+    transition: all 0.3s ease;
+}
+
+.btn-success:hover {
+    background-color: #157347;
+    border-color: #146c43;
+    transform: translateY(-3px); 
+    box-shadow: 0 8px 20px rgba(25, 135, 84, 0.3);
+}
+
+.btn-outline-dark {
+    color: #495057;
+    border-color: #ced4da; 
+    padding: 14px 30px;
+    font-weight: 600;
+    border-radius: 50px;
+    transition: all 0.3s ease;
+}
+
+.btn-outline-dark:hover {
+    color: #ffffff !important; 
+    background-color: #198754 !important; 
+    border-color: #198754 !important; 
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(73, 80, 87, 0.2);
+}
+
+/* ================================================= */
+/* ============ HOME PAGE SECTIONS ============= */
+/* ================================================= */
+
+.hero .image-box img {
+    height: 450px;
+    width: 100%;
+    object-fit: cover;
+}
+
+.hero .coin-overlay {
+    position: absolute;
+    bottom: 30px;
+    left: 30px;
+    background-color: rgba(0, 0, 0, 0.7);
+    color: #fff;
+    padding: 18px 25px;
+    border-radius: 16px; 
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.6);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 2px;
+    font-size: 1.1rem;
+    font-weight: 500;
+    z-index: 2;
+}
+
+.hero .coin-overlay span {
+    line-height: 1.2;
+}
+
+.hero .coin-overlay .fw-bold {
+    color: #ffc107; 
+    text-shadow: 0 1px 3px rgba(0,0,0,0.4);
+}
+
+/* ---- Mengapa Ecoliving? ---- */
+.feature-card {
+    background-color: #fff;
+    border: none;
+    border-radius: 20px; 
+    box-shadow: 0 10px 30px rgba(0,0,0,0.08); 
+    transition: all 0.4s ease;
+}
+.feature-card:hover {
+    box-shadow: 0 15px 40px rgba(0,0,0,0.15);
+    transform: translateY(-8px); 
+}
+.feature-icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+    background-color: #e6ffe6; 
+    border: none;
+    color: #198754;
+    margin: 0 auto;
+}
+.feature-icon i {
+    color: inherit !important; 
+    font-size: 2.25rem;
+}
+
+/* ---- (Mudah & Menguntungkan) ---- */
+.step-card {
+    background-color: #fff;
+    border-radius: 20px;
+    padding: 30px 20px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+    text-align: center;
+    transition: all 0.3s ease;
+}
+.step-card:hover {
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+}
+.step-number {
+    display: none !important; 
+}
+.step-icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+    margin-bottom: 15px;
+    font-size: 2.5rem;
+}
+.step-card:nth-child(1) .step-icon {
+    background-color: #e0f7ff;
+    color: #0d6efd;
+}
+.step-card:nth-child(2) .step-icon {
+    background-color: #e6ffe6;
+    color: #198754;
+}
+.step-card:nth-child(3) .step-icon {
+    background-color: #fff4e6;
+    color: #fd7e14;
+}
+.step-card:nth-child(4) .step-icon {
+    background-color: #f7e0ff;
+    color: #6f42c1;
+}
+.step-card .step-icon i { color: inherit; }
+
+
+/* ---- (Dampak Positif Kita) ---- */
+.impact-card {
+    background-color: #fff;
+    border-radius: 20px;
+    padding: 30px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.08);
+    transition: transform 0.2s ease;
+}
+.impact-card:hover {
+    transform: translateY(-5px);
+}
+.impact-card .progress {
+    height: 10px; 
+    border-radius: 50px;
+    background-color: #e9ecef;
+}
+.impact-card .progress-bar {
+    border-radius: 50px;
+}
+.col-lg-3:nth-child(1) .impact-card .progress-bar { background-color: #198754 !important; }
+.col-lg-3:nth-child(2) .impact-card .progress-bar { background-color: #0d6efd !important; }
+.col-lg-3:nth-child(3) .impact-card .progress-bar { background-color: #198754 !important; }
+.col-lg-3:nth-child(4) .impact-card .progress-bar { background-color: #6f42c1 !important; }
+
+.cta-section {
+    background-color: #157347 !important; 
+    padding: 80px 0;
+}
+.cta-section .btn-light {
+    color: #198754 !important;
+}
+
+
+/* ================================================= */
+/* ============ ARTIKEL PAGE STYLES ============ */
+/* ================================================= */
+.card-img-top {
+    height: 200px;
+    object-fit: cover;
+}
+.card {
+    border-radius: 20px !important;
+    border: none !important;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
+.card-body .badge {
+    padding: 8px 15px;
+    border-radius: 50px;
+    font-size: 0.85rem;
+    font-weight: 600;
+}
+
+
+/* ================================================= */
+/* ============ SISTEM KOIN PAGE STYLES ============ */
+/* ================================================= */
+
+/* --- CARD STATISTIK  --- */
+.stats-card {
+    background-color: #fff;
+    border-radius: 20px;
+    padding: 30px 20px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.08);
+    border: none;
+    transition: all 0.3s ease;
+}
+.stats-card:hover {
+    box-shadow: 0 12px 30px rgba(0,0,0,0.15);
+    transform: translateY(-5px);
+}
+.stats-card i {
+    font-size: 2.8rem;
+    margin-bottom: 8px;
+    display: block;
+}
+.stats-card p {
+    font-size: 0.95rem;
+}
+.stats-card:nth-child(1) .text-success { color: #157347 !important; } 
+
+/* --- TAB STYLING --- */
+.nav-tabs {
+    border-bottom: none;
+}
+.nav-tabs .nav-link {
+    font-weight: 600;
+    color: #495057;
+    border: none;
+    border-radius: 12px 12px 0 0;
+    transition: all 0.3s ease;
+    background-color: #f0f2f5;
+    margin-right: 8px;
+    padding: 12px 25px;
+}
+
+.nav-tabs .nav-link:hover {
+    color: #212529;
+    background-color: #e9ecef;
+}
+
+.nav-tabs .nav-link.active {
+    color: #212529 !important;
+    background-color: #fff !important;
+    border-bottom: 4px solid #198754 !important;
+    margin-bottom: -1px; 
+}
+
+#coinTabsContent .tab-pane {
+    padding: 25px !important;
+    border: none;
+    border-radius: 0 20px 20px 20px; 
+    background-color: #fff;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+}
+
+/* --- NILAI TUKAR --- */
+.list-group-item {
+    padding: 20px;
+    border: 1px solid #e9ecef;
+    margin-bottom: 10px;
+    border-radius: 12px !important;
+    transition: background-color 0.2s;
+}
+
+.list-group-item:hover {
+    background-color: #f7fdf7;
+}
+
+.list-group-item i {
+    font-size: 1.2rem;
+}
+
+.list-group-item .fw-bold {
+    font-size: 1.1rem;
+}
+
+
+/* --- REWARD CARD --- */
+.reward-card {
+    border-radius: 16px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+    overflow: hidden;
+    border: 1px solid #e9ecef;
+    transition: transform 0.3s;
+    background-color: #fff;
+}
+
+.reward-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+}
+
+.reward-card img {
+    width: 100%;
+    height: 180px; 
+    object-fit: cover;
+}
+
+.reward-label {
+    position: absolute;
+    top: 15px;
+    left: 15px;
+    background-color: #198754; 
+    color: #fff;
+    padding: 5px 10px;
+    font-size: 0.75rem;
+    border-radius: 6px;
+    font-weight: 700;
+    z-index: 10;
+}
+
+.reward-card .btn-dark {
+    background-color: #495057;
+    border-color: #495057;
+    transition: all 0.2s;
+}
+.reward-card .btn-dark:hover {
+    background-color: #212529;
+    border-color: #212529;
+}
+
+/* --- RIWAYAT TRANSAKSI LIST STYLE --- */
+.transaction-item {
+    background-color: #fff;
+    border-bottom: 1px solid #f0f0f0; 
+    transition: background-color 0.2s;
+}
+
+.transaction-item:last-child {
+    margin-bottom: 0 !important;
+    border-bottom: none; 
+} 
+
+.transaction-item:hover {
+    background-color: #fcfcfc;
+}
+
+.transaction-item i {
+    flex-shrink: 0; 
+}
+/* ================================================= */
+/* ============ KONTAK PAGE STYLES ============= */
+/* ================================================= */
+.info-card {
+    background-color: #fff;
+    border-radius: 20px;
+    padding: 30px !important;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.08);
+    border-left: 5px solid #198754; 
+    transition: transform 0.2s;
+}
+.info-card:hover {
+    transform: translateX(5px);
+}
+.contact-form-box {
+    border-radius: 20px !important;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.08) !important;
+    padding: 40px !important;
+}
+.form-control, .input-group-text {
+    border-radius: 12px !important;
+    padding: 12px;
+}
+.alert-success {
+    background-color: #d1e7dd;
+    color: #0f5132;
+    border-color: #badbcc;
+    border-radius: 12px !important;
+    font-weight: 600;
+}
+
+
+/* ============ FOOTER STYLES ============ */
+footer {
+    background-color: #0b1a1c !important; 
+    color: #f8f9fa !important;
+    padding-top: 80px !important;
+    padding-bottom: 40px !important;
+}
+
+footer h5 {
+    color: #fff !important; 
+    font-weight: 700;
+    margin-bottom: 20px;
+    font-size: 1.2rem;
+}
+
+.footer-link-fixed, .footer-link-article, .small-text, footer .text-light, .article-date, .copyright-text, .social-text {
+    color: #ced4da !important; 
+    text-decoration: none;
+    font-size: 0.9rem !important;
+    line-height: 1.6;
+    transition: color 0.2s ease;
+}
+
+.footer-link-fixed:hover, .footer-link-article:hover {
+    color: #198754 !important; 
+}
+
+.footer-hr {
+    border-top: 1px solid #333;
+    opacity: 1;
+    margin-top: 25px;
+    margin-bottom: 20px;
+}
+
+.social-circle {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 38px;
+    height: 38px;
+    border-radius: 50%;
+    background-color: #495057; 
+    color: #fff !important; 
+    font-size: 1.1rem; 
+    text-decoration: none;
+    transition: background-color 0.3s ease;
+    margin-left: 10px; 
+}
+
+.social-circle:hover {
+    background-color: #198754; 
+    color: #ffffff !important; 
+}
+
+.footer-article {
+    display: flex;
+    align-items: flex-start;
+    margin-bottom: 15px;
+}
+
+.footer-article img {
+    width: 70px;
+    height: 70px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-right: 12px;
+    border: 1px solid rgba(206, 212, 218, 0.1);
+}
+
+/* Responsif */
+@media (max-width: 992px) {
+    .hero .image-box img {
+        height: 350px;
+    }
+}
+@media (max-width: 768px) {
+    .hero .image-box {
+        order: -1; /* gambar naik ke atas di mobile, ini tetap oke */
+    }
+
+    .hero .image-box img {
+        height: 260px;
+    }
+
+    .hero .coin-overlay {
+        bottom: 12px;
+        left: 12px;
+        transform: none;
+        width: auto;
+        text-align: left;
+        align-items: flex-start;
+        padding: 6px 10px;
+        font-size: 0.8rem;
+        border-radius: 10px;
+        gap: 0;
+    }
+
+    footer {
+        text-align: center;
+    }
+    .footer-article {
+        justify-content: center;
+    }
+    .social-icons-footer {
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+    .social-circle {
+        margin: 8px;
+    }
+}
+
+/* ============================= */
+/* NAV TAB NILAI TUKAR / REWARD / RIWAYAT */
+/* ============================= */
+#coinTabs {
+    margin-bottom: 0;
+}
+
+/* Mobile: tab jadi 3 kolom berderet */
+@media (max-width: 576px) {
+    #coinTabs {
+        flex-wrap: nowrap;              /* jangan turun ke bawah */
+    }
+
+    #coinTabs .nav-link {
+        width: 33.3333%;                /* masing-masing 1/3 lebar */
+        margin-right: 0;
+        padding: 0.6rem 0.25rem;        /* padding diperkecil */
+        font-size: 0.85rem;             /* teks lebih kecil */
+        text-align: center;
+        border-radius: 0;               /* biar nyatu */
+    }
+
+    /* sudut kiri & kanan tetap membulat */
+    #coinTabs .nav-item:first-child .nav-link {
+        border-top-left-radius: 0.75rem;
+    }
+    #coinTabs .nav-item:last-child .nav-link {
+        border-top-right-radius: 0.75rem;
+    }
+}
+
+
+/* ========================= */
+/* TOMBOL "TAMBAH" NILAI TUKAR */
+/* ========================= */
+
+.btn-tambah-nilai {
+    border-radius: 999px;      /* pill */
+    padding: 0.45rem 1.1rem;
+    font-size: 0.9rem;
+    min-width: 110px;
+}
+
+.btn-tambah-nilai i {
+    margin-right: 4px;
+}
+
+/* Mobile: tombol jangan terlalu besar */
+@media (max-width: 576px) {
+    .btn-tambah-nilai {
+        padding: 0.35rem 0.9rem;
+        font-size: 0.8rem;
+        min-width: auto;       /* lebar ikut konten */
+    }
+
+    /* sedikit rapatkan isi kartu */
+    #nilai .list-group-item {
+        padding: 14px 12px;
+    }
+}
+
+/* ========================= */
+/* NAV TABS RESPONSIVE       */
+/* ========================= */
+
+.nav-tabs {
+    display: flex;
+    overflow-x: auto;
+    white-space: nowrap;
+    flex-wrap: nowrap !important;
+    -webkit-overflow-scrolling: touch;
+    border-bottom: none !important;
+    gap: 10px;
+    padding-bottom: 5px;
+}
+
+.nav-tabs::-webkit-scrollbar {
+    height: 0;
+}
+
+.nav-tabs .nav-link {
+    flex: 1 0 auto;
+    min-width: 120px;
+    text-align: center;
+    border: none;
+    background: #f5f5f5;
+    border-radius: 10px 10px 0 0;
+    font-weight: 600;
+    padding: 10px 14px;
+}
+
+.nav-tabs .nav-link.active {
+    background: #ffffff;
+    border-bottom: 3px solid #198754 !important;
+    color: #198754 !important;
+    font-weight: 700;
+}
+
+/* Tombol Tambah versi mobile */
+@media (max-width: 480px) {
+    .list-group-item .btn {
+        padding: 6px 14px !important;
+        font-size: 0.85rem !important;
+        border-radius: 20px !important;
+    }
+}
